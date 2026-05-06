@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# Environments
+.env
+.venv/
+venv/
+conda/
+
+# Dataset files
+coco/
+data/
+images/
+annotations/
+
+# Model checkpoints and outputs
+checkpoints/
+checkpoint/
+ckpt/
+weights/
+pretrained/
+outputs/
+runs/
+wandb/
+logs/
+
+# Large model files
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+
+# Large array/cache files
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.pkl
+*.cache
+
+# System files
+.DS_Store
+
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
